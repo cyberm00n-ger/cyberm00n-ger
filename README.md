@@ -2,7 +2,7 @@
 
 # Sebastian Haas
 
-**AI Security Engineer · Compliance & Research**
+**Senior AI Engineer · Chief AI Officer**
 
 *Always a nerd. Always building.*
 
@@ -14,13 +14,13 @@
 
 ## Focus
 
-I build and test AI systems — from GPU kernels to autonomous agents. My work connects adversarial evaluation, compliance engineering, and applied research in the defense industry.
+I build and test AI systems — from GPU kernels to autonomous agents. My work sits at the intersection of AI strategy and hands-on engineering: sovereign AI, local LLMs, agentic systems, secure infrastructure, and adversarial evaluation.
 
 | | |
 |---|---|
 | **AI Security** | Attack systems early, find edge cases, and engineer controls that survive. |
-| **Compliance** | Translate obligations into technical controls, traceability, and evidence. |
-| **Research** | Test assumptions through reproducible experiments and technical writing. |
+| **AI Infrastructure** | Design secure, scalable, on-premise platforms people can actually run. |
+| **Agentic Engineering** | Move beyond chatbots toward systems that execute meaningful work. |
 | **Systems** | Own the path from an unclear problem to a shipped, operable system. |
 
 Based in Kiel, Germany.
