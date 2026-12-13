@@ -52,15 +52,6 @@ BSI IT-Grundschutz-Praktiker · BSI IT-Grundschutz-Ersthelfer · CompTIA Cloud+ 
 
 ---
 
-## Stack
-
-Go · Python · Bash · Rust · Swift  
-Kubernetes · Docker · AWS · Azure · Linux  
-Active Directory · Burp Suite · Splunk · YARA / Sigma  
-EU AI Act · CIS · DISA STIG · BSI IT-Grundschutz · SBOM
-
----
-
 ## Education & volunteering
 
 **B.Sc. Cyber Security** — IU Internationale Hochschule (2022–2026)  
